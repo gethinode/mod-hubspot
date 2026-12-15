@@ -28,6 +28,8 @@ github.com/gethinode/mod-hubspot/v4 v4.0.4 h1:jnpGWKyYOoq4GuApp01+Gx5CI6XTDJjieK
 github.com/gethinode/mod-hubspot/v4 v4.0.4/go.mod h1:5hCTKSGbOXd5U52kfvopesQi6NAZgUeFaTGlrcPgKBQ=
 github.com/gethinode/mod-hubspot/v4 v4.0.6 h1:eiyI+4wEkQqjBgjXKNs0Fy853dI6yJn0mpAnts7B4d4=
 github.com/gethinode/mod-hubspot/v4 v4.0.6/go.mod h1:XH2U7qIAIcXbmqj3ZwvSWROc7xr+JmMsgvQey3d+Krc=
+github.com/gethinode/mod-hubspot/v4 v4.0.8 h1:wi/74XzrCmOJdEWDmi/fP1uobOi2v3Y9WqeiLT0tGn4=
+github.com/gethinode/mod-hubspot/v4 v4.0.8/go.mod h1:9xjUP5nq09z98V3jZ2yEcbnjTnwn5W/r3QG5MASU5xc=
 github.com/gethinode/mod-utils/v2 v2.8.1 h1:u7sFbgJ5sBEMYC/GwcMRyjRAd5NxTjBnbld5b0V5n98=
 github.com/gethinode/mod-utils/v2 v2.8.1/go.mod h1:GTYeknoLujNjfDxI+V9Dcug26CYJSTJ0B/U2dagw9oY=
 github.com/gethinode/mod-utils/v2 v2.8.2 h1:rKndAMmRBSO5Cgoa/2CvF5XchDSvLvd4TYAbfbbQVhE=
