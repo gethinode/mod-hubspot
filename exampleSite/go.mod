@@ -4,5 +4,5 @@ go 1.19
 
 require (
 	github.com/gethinode/mod-hubspot/v4 v4.0.8 // indirect
-	github.com/gethinode/mod-utils/v6 v6.19.3 // indirect
+	github.com/gethinode/mod-utils/v6 v6.20.0 // indirect
 )
